@@ -10,3 +10,4 @@ Bu depo, **Python**, **OpenCV (`cv2`)** ve **NumPy** kullanarak temel görüntü
 * **`d03.py` – Renk Dönüşümleri ve Eşikleme:** Renk uzayı dönüşümleri (örneğin gri tonlama), yoğunluk/parlaklık ayarları ve eşikleme (thresholding) uygulamaları.
 * **`d04.py` – Filtreleme ve Kenar İncelemesi:** Bulanıklaştırma/gürültü giderme filtreleri, çekirdek (kernel) tabanlı işlemler ve görüntüdeki geçiş/kenar bilgilerinin incelenmesi.
 * **`d05.py` – Geometrik İşlemler ve Uygulama:** Boyutlandırma, kırpma/döndürme veya çizim işlemleri ile temel görüntü işleme adımlarının bir arada uygulanması.
+*  **`d06.py` – **Histogram Çizimi ve Pozlama Teşhisi:** `cv2.calcHist` ve normalize edilmiş tuval üzerinde gri seviye histogramı oluşturur; ortalama ve standart sapma değerlerine göre karanlık, parlak, düşük kontrastlı veya iyi pozlanmış görüntü teşhisi koyarak dört örnek paneli yan yana görüntüler.
